@@ -1,0 +1,6 @@
+{
+  "name": "MedMinder",
+  "description": "An offline-first medical alarm, vitals log, digital calendar sync, side effects tracer, and biweekly blood sugar tracking manager with Excel sheet export capability.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
